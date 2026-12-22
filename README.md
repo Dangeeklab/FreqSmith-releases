@@ -8,8 +8,6 @@ FreqSmith is a system-wide audio equalizer for Windows. Draw a curve, hear it ev
 
 ![FreqSmith](assets/hero.jpg)
 
-![The curve editor](assets/main.png)
-
 > **Public beta.** FreqSmith is looking for testers. Download it, use it, and tell us what breaks or what is missing.
 
 ## Download

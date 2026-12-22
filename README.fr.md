@@ -8,8 +8,6 @@ FreqSmith est un égaliseur audio pour Windows qui agit sur tout le système : d
 
 ![FreqSmith](assets/hero.jpg)
 
-![The curve editor](assets/main.png)
-
 > **Bêta publique.** FreqSmith cherche des testeurs. Télécharge-le, utilise-le et dis-nous ce qui plante ou ce qui manque.
 
 ## Téléchargement
