@@ -8,6 +8,8 @@ FreqSmith est un égaliseur audio pour Windows qui agit sur tout le système : d
 
 ![FreqSmith](assets/hero.jpg)
 
+![The curve editor](assets/main.png)
+
 > **Bêta publique.** FreqSmith cherche des testeurs. Télécharge-le, utilise-le et dis-nous ce qui plante ou ce qui manque.
 
 ## Téléchargement
@@ -37,6 +39,10 @@ Prérequis : Windows 10 ou 11, 64 bits.
 Le code source est fermé. Ce dépôt ne contient que les téléchargements, la documentation et le suivi des retours.
 
 ## Confidentialité : ce que la Bêta envoie
+
+Écran affiché au premier lancement (en anglais) :
+
+![Écran de consentement de la Bêta](assets/consent.png)
 
 La Bêta est gratuite en échange de statistiques d'usage anonymes. Un écran au premier lancement liste précisément ce qui est collecté ; il faut l'accepter pour utiliser la Bêta. Détail complet dans [PRIVACY.md](PRIVACY.md).
 

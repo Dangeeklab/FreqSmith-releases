@@ -31,7 +31,7 @@ No usage statistics. The Trial sends a hashed machine identifier and its start d
 
 ### Your rights
 
-You can ask for erasure of your data. Contact us through [GitHub Discussions](../../discussions) or the support address given in the app (Options > About), including your installation ID. We reply within 30 days (Quebec Law 25).
+You can ask for erasure of your data. Contact us through [GitHub Discussions](../../discussions) or write to dangeeklab@gmail.com, including your installation ID. We reply within 30 days (Quebec Law 25).
 
 ## Français
 
@@ -62,4 +62,4 @@ Aucune statistique d'usage. L'Essai envoie un identifiant de machine haché et s
 
 ### Tes droits
 
-Tu peux demander l'effacement de tes données. Écris-nous via les [Discussions GitHub](../../discussions) ou l'adresse de support indiquée dans l'application (Options > À propos), avec ton identifiant d'installation. Réponse sous 30 jours (Loi 25).
+Tu peux demander l'effacement de tes données. Écris-nous via les [Discussions GitHub](../../discussions) ou écris à dangeeklab@gmail.com, avec ton identifiant d'installation. Réponse sous 30 jours (Loi 25).

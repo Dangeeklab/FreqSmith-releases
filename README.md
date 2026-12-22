@@ -8,6 +8,8 @@ FreqSmith is a system-wide audio equalizer for Windows. Draw a curve, hear it ev
 
 ![FreqSmith](assets/hero.jpg)
 
+![The curve editor](assets/main.png)
+
 > **Public beta.** FreqSmith is looking for testers. Download it, use it, and tell us what breaks or what is missing.
 
 ## Download
@@ -37,6 +39,10 @@ Requirements: Windows 10 or 11, 64-bit.
 The source code is closed. This repository only holds the downloads, the documentation and the issue tracker.
 
 ## Privacy: what the Beta sends
+
+This is the screen shown at first launch:
+
+![Beta consent screen](assets/consent.png)
 
 The Beta is free in exchange for anonymous usage statistics. A screen at first launch lists exactly what is collected; you must accept to use the Beta. Full details in [PRIVACY.md](PRIVACY.md).
 
