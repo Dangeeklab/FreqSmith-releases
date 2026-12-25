@@ -2,7 +2,7 @@
 
 **Forge your sound.**
 
-[English](README.md)
+**Site web : [freqsmith.dangeeklab.ca](https://freqsmith.dangeeklab.ca/)** · [English](README.md)
 
 FreqSmith est un égaliseur audio pour Windows qui agit sur tout le système : dessine une courbe, et tu l'entends partout (jeux, musique, appels, vidéo). Il embarque son propre moteur audio (FreqSmithEngine) : aucun autre logiciel d'égalisation n'est requis.
 

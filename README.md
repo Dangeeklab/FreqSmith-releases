@@ -2,7 +2,7 @@
 
 **Forge your sound.**
 
-[Français](README.fr.md)
+**Website: [freqsmith.dangeeklab.ca](https://freqsmith.dangeeklab.ca/)** · [Français](README.fr.md)
 
 FreqSmith is a system-wide audio equalizer for Windows. Draw a curve, hear it everywhere: games, music, calls, video. It ships with its own audio engine (FreqSmithEngine), so no other equalizer software is required.
 
